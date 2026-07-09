@@ -1,0 +1,12 @@
+.vs/
+out/
+*.user
+x64/
+Debug/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.log
+*.recipe
+*.tlog
